@@ -30,8 +30,7 @@ gulp.task('build', ['render', 'styles'], function() {
   gulp.src([
     'src/404.html',
     'src/favicon.png',
-    'src/apple-touch-icon.png',
-    'src/CNAME'
+    'src/apple-touch-icon.png'
   ], { dot:true }).pipe(gulp.dest('build/'));
 
   gulp.src('src/css/style.css.map').pipe(gulp.dest('build/css'));
